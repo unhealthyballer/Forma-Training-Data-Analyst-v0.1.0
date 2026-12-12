@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  /* Light Theme — Intervals.icu High-Density Crisp */
+  --bg-canvas: #f4f6f9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eef2f6;
+  --bg-subtle: #f8fafc;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* Semantic Athletic Metric Tokens */
+  --accent-brand: #059669;
+  --accent-fitness: #2563eb;
+  --accent-fatigue: #ea580c;
+  --accent-form: #10b981;
+  --accent-load: #7c3aed;
+  --accent-alert: #dc2626;
+  --accent-warn: #d97706;
+}
+
+.dark {
+  /* Dark Theme — WHOOP / Linear Precision Dark */
+  --bg-canvas: #090b10;
+  --bg-surface: #11151e;
+  --bg-elevated: #171d29;
+  --bg-subtle: #0d1017;
+  --border-subtle: #1f2737;
+  --border-strong: #2d384f;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --accent-brand: #10b981;
+  --accent-fitness: #3b82f6;
+  --accent-fatigue: #f97316;
+  --accent-form: #10b981;
+  --accent-load: #a855f7;
+  --accent-alert: #ef4444;
+  --accent-warn: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+  .forma-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+  }
+
+  .forma-card-elevated {
+    background-color: var(--bg-elevated);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+  }
+
+  .forma-input {
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-primary);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.15s ease;
+  }
+
+  .forma-input:focus {
+    border-color: var(--accent-fitness);
+  }
+}
