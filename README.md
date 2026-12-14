@@ -10,7 +10,7 @@
 [![Next.js](https://img.shields.io/badge/Next.js-15-black)](https://nextjs.org/)
 [![Local-First](https://img.shields.io/badge/Storage-100%25%20Local%20IndexedDB-3b82f6)](#privacy--local-first-architecture)
 
-**[Live Demo (Replace with your Vercel / GitHub Pages URL)](#deploy-your-own)** · **[User Guide](./USER_GUIDE.md)** · **[中文使用说明书](./USER_GUIDE.zh-CN.md)**
+**[Live Demo (No Login Required)](https://unhealthyballer.github.io/Forma-Training-Data-Analyst-v0.1.0/)** · **[User Guide](./USER_GUIDE.md)** · **[中文使用说明书](./USER_GUIDE.zh-CN.md)**
 
 </div>
 
